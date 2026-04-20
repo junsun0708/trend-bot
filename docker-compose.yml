@@ -1,0 +1,9 @@
+services:
+  trend-bot:
+    build: .
+    container_name: trend-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - TZ=Asia/Seoul
